@@ -1,0 +1,4 @@
+algorithm,average waiting time
+fcfs,5.75
+sjf,5.25
+round robin,9.75
